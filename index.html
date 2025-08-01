@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulario de Contacto</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="conteiner-form">
+    <h2>Contáctanos</h2>
+
+    <form id="contactForm" class="contact-form">
+      <label for="user-name">Nombre:</label>
+      <input type="text" name="nombre" id="user-name" placeholder="Tu nombre completo" required />
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" name="email" id="email" placeholder="tucorreo@email.com" required />
+
+      <label for="msg">Mensaje:</label>
+      <textarea name="mensaje" id="mensaje" placeholder="Escribe tu mensaje aquí..." rows="5" required></textarea>
+
+      <button type="submit">Enviar Mensaje</button>
+    </form>
+  </div>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
